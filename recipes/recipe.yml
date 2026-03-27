@@ -52,6 +52,7 @@ modules:
           - org.videolan.VLC
           - com.valvesoftware.Steam
           - org.onlyoffice.desktopeditors
+          - org.telegram.desktop
 
   - type: bling
     install:
